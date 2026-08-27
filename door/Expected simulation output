@@ -1,0 +1,7 @@
+Time=0  | Doorbell=0 | Visitor=0 | Bell=0 | Visitor Count=  0
+Time=20 | Doorbell=1 | Visitor=1 | Bell=1 | Visitor Count=  1
+Time=30 | Doorbell=0 | Visitor=0 | Bell=0 | Visitor Count=  1
+Time=40 | Doorbell=1 | Visitor=1 | Bell=1 | Visitor Count=  2
+Time=50 | Doorbell=0 | Visitor=0 | Bell=0 | Visitor Count=  2
+Time=60 | Doorbell=1 | Visitor=1 | Bell=1 | Visitor Count=  3
+Time=70 | Doorbell=0 | Visitor=0 | Bell=0 | Visitor Count=  3
